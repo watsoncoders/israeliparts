@@ -1,0 +1,56 @@
+var tailJS = new Array();
+
+tailJS["enterQueryString"] 				= "יש להזין מילת חיפוש";
+tailJS["typeTheCode"] 					= "נא לרשום את התווים המופיעים במסגרת";
+tailJS["typeTheCodeError"] 				= "שגיאה בהקלדת התווים. נא להקלידם שוב";
+tailJS["productAddedToCart"] 			= "המוצר הוסף לסל";
+tailJS["productAddedToCartClose"] 		= "סגור";
+tailJS["notCopy"] 						= "אין להעתיק.";
+tailJS["forumAddNewMsgForm1"] 			= "יש להזין כותרת להודעה";
+tailJS["forumAddNewMsgForm2"] 			= "כדי לקבל הודעה על תגובות יש להזין כתובת דוא\"ל";
+tailJS["forumAddNewMsgForm3"] 			= "יש להמתין לסיום טעינת הקבצים";
+tailJS["blog_showComments"]				= "הצגת תגובות";
+tailJS["blog_hideComments"]				= "הסתרת תגובות";
+tailJS["blog_enterName"]				= "יש להזין שם";
+tailJS["blog_enterEmail"]				= "יש להזין דואר אלקטרוני";
+tailJS["blog_enterValidEmail"]			= "יש להזין דואר אלקטרוני חוקי";
+tailJS["blog_enterTitle"]				= "יש להזין כותרת לתגובה";
+tailJS["blog_enterContent"]				= "יש להזין תוכן לתגובה";
+tailJS["blog_enterYourName"]			= "יש להזין את שמך";
+tailJS["blog_enterYourEmail"]			= "יש להזין דואר אלקטרוני שלך";
+tailJS["blog_enterFName"]				= "יש להזין את שם החבר";
+tailJS["blog_enterFEmail"]				= "יש להזין דואר אלקטרוני של החבר";
+tailJS["blog_enterBlogName"]			= "ש להזין את שם הבלוג";
+tailJS["blog_enterPostTitle"]			= "יש להזין כותרת לרשומה";
+tailJS["blog_enterPostText"]			= "יש להזין תוכן לרשומה";
+tailJS["blog_confirmDeletePost"]		= "יש ללחוץ OK למחיקת הרשומה מהבלוג";
+tailJS["blog_confirmDeleteComment"]		= "יש ללחוץ OK למחיקת התגובה";
+tailJS["questionnaire_mandatoryText"]	= "יש להזין תשובה לשאלה מספר ";
+tailJS["questionnaire_mandatoryText2"]	= "יש להזין תשובה לשאלה המסומנת";
+tailJS["questionnaire_mandatoryRadio"]	= "יש לבחור את אחת התשובות עבור שאלה מספר ";
+tailJS["questionnaire_mandatoryRadio2"]	= "יש לבחור את אחת התשובות עבור השאלה המסומנת";
+
+tailJS["israeli_birthYear"]				= "יש לבחור שנת לידה";
+tailJS["israeli_birthMonth"]			= "יש לבחור חודש";
+tailJS["israeli_birthDay"]				= "יש לבחור יום";
+tailJS["israeli_legalBirthday"]			= "תאריך לידה לא חוקי. נא להזין שוב";
+tailJS["israeli_confirm4"]				= "יש לאשר את ארבעת התנאים הראשונים";
+tailJS["israeli_confirm3"]				= "יש לאשר את שלושת התנאים הראשונים";
+
+/* ---------------------------------------------------------------- */
+/* commonEncode														*/
+/* ---------------------------------------------------------------- */
+function commonEncode (text)
+{
+	text = text.replace (/@/g, "@!");
+	return text;
+}
+
+/* ---------------------------------------------------------------- */
+/* commonDecode														*/
+/* ---------------------------------------------------------------- */
+function commonDecode (text)
+{
+	text = text.replace (/@!/g, "@");	
+	return text;
+}
